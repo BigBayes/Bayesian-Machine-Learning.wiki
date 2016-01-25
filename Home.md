@@ -31,6 +31,7 @@ Bayesian Nonparametrics and stochastic processes
 * Harry Crane on networks
 * Neil Sheppard on Levy processes
 * GP inducing points
+* GP kernel structure learning (Duvenaud et al arxiv:1302.4922v4)
 
 External speakers
 * Andriy Mnih, Nicholas Heess, Charles Blundell
