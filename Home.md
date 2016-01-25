@@ -54,7 +54,9 @@ Date| Topic|Presenters
 
 
 
-# [JFC Kingman. Poisson Processes. Oxford Science Publications, 1993.] (http://ukcatalogue.oup.com/product/9780198536932.do)
+### Poisson Processes
+
+[JFC Kingman. Poisson Processes. Oxford Science Publications, 1993.] (http://ukcatalogue.oup.com/product/9780198536932.do)
 
 Date| Topic|Presenters
 ----|----|----
