@@ -33,6 +33,9 @@ Bayesian Nonparametrics and stochastic processes
 * GP inducing points
 * GP kernel structure learning (Duvenaud et al arxiv:1302.4922v4)
 
+Bayesian learning in general
+* Bayesian dark Knowledge (Korattikara et al)
+
 External speakers
 * Andriy Mnih, Nicholas Heess, Charles Blundell
 * Richard Xu
