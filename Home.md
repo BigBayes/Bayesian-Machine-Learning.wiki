@@ -36,4 +36,4 @@ External speakers
 * Andriy Mnih, Nicholas Heess, Charles Blundell
 * Richard Xu
 
-[[Past Meetings]] (2014-2015)
+# [[Past Meetings]] (2014-2015)
