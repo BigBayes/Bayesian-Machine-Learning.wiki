@@ -5,7 +5,8 @@
 ## Upcoming
 Date| Topic|Presenters
 ----|----|----
-26/1 | external speaker | Julien Berestycki - ["Extremal point process of the branching Brownian motion"](http://arxiv.org/abs/1104.3738)
+26/1 | External talk - ["Extremal point process of the branching Brownian motion"](http://arxiv.org/abs/1104.3738) | Julien Berestycki 
+ | Organisational meeting | all
 2/2 | |
 9/2 | |
 16/2 | |
