@@ -3,19 +3,30 @@
 * **Where?** LG.04, Department of Statistics, 24-29 St Giles'
 
 ## Upcoming
- * 24 January 2016 - Julien Berestycki - ["Extremal point process of the branching Brownian motion"](http://arxiv.org/abs/1104.3738)
+Date| Topic|Presenters
+----|----|----
+24/1 | external speaker | Julien Berestycki - ["Extremal point process of the branching Brownian motion"](http://arxiv.org/abs/1104.3738)
 
 ## Upcoming Topics:
+Variational inference and expectation propagation (Yee Whye)
+* Wainwright & Jordan
+* Heskes & Zoeter
+* BB-alpha
+
+SDEs and SGMCMC (Sebastian)
+* Emily Fox Family of SDEs paper
+* Changyou Chen & Lawrence Carin series (Dec 2015)
+
+Bayesian Nonparametrics and stochastic processes
 * [Gnedin & Pitman. Notes on the occupancy problem with infinitely many boxes: general asymptotics and power laws. Proba. surveys.]
 * Harry Crane on Ewens' Sampling Formula
 * Asmussen & Rosinsky, Cohen & Rosinsky on Gaussian tail approximations of Levy processes
 * Tree processes (DDT, PYDT, coalescent, Gibbs fragmentation, continuum random trees?)
 * Harry Crane on networks
 * Neil Sheppard on Levy processes
-* Sebastian on SDEs (alternative is the engineering 1 week course)
 * GP inducing points
 
-"external speakers":
+External speakers
 * Andriy Mnih, Nicholas Heess, Charles Blundell
 * Richard Xu
 
