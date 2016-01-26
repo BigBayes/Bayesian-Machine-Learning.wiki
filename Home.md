@@ -32,6 +32,7 @@ Bayesian Nonparametrics and stochastic processes
 * Neil Sheppard on Levy processes
 * GP inducing points
 * GP kernel structure learning (Duvenaud et al arxiv:1302.4922v4)
+* Structure learning in matrix factorisation (Grosse et al)
 
 Bayesian learning in general
 * Bayesian dark Knowledge (Korattikara et al)
@@ -39,5 +40,13 @@ Bayesian learning in general
 External speakers
 * Andriy Mnih, Nicholas Heess, Charles Blundell
 * Richard Xu
+
+Model checking, evaluation (BDA Gelman)
+* Posterior predictive checks 
+* WAIC
+
+
+
+
 
 # [[Past Meetings]] (2014-2015)
