@@ -5,10 +5,10 @@
 ## Upcoming
 Date| Topic|Presenters
 ----|----|----
-16 February 2016 | ? | ?
-9 February 2016 | W&J rest of chap 4, (chap 5) | Thibaut Lienart, (*volunteer needed!*)
-2 February 2016 | W&J chap 3 - 4.1 | Leonard Hasenclever + Stefan Webb
 26 January 2016 | External talk - ["Extremal point process of the branching Brownian motion"](http://arxiv.org/abs/1104.3738) | Julien Berestycki 
+2 February 2016 | W&J chap 3 - 4.1 | Leonard Hasenclever + Stefan Webb
+9 February 2016 | W&J rest of chap 4, (chap 5) | Thibaut Lienart, (**volunteer needed!**)
+16 February 2016 | ? | ?
 
 ## Upcoming Topics:
 Variational inference and expectation propagation (Yee Whye)
