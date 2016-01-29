@@ -7,8 +7,8 @@ Date| Topic|Presenters
 ----|----|----
 26/1 | External talk - ["Extremal point process of the branching Brownian motion"](http://arxiv.org/abs/1104.3738) | Julien Berestycki 
  | Organisational meeting | all
-2/2 | |
-9/2 | |
+2/2 | W&J chap 3 - 4.1 | Leonard Hasenclever + Stefan Webb
+9/2 | W&J rest of chap 4, (chap 5) | Thibaut Lienart, (?)
 16/2 | |
 23/2 | |
 1/3 | |
@@ -16,8 +16,10 @@ Date| Topic|Presenters
 ## Upcoming Topics:
 Variational inference and expectation propagation (Yee Whye)
 * Wainwright & Jordan
-* Heskes & Zoeter
+* EP for approximate inference (Heskes & Zoeter)
 * BB-alpha
+* Convergent EP (Lobato), 
+* Fast convergent algorithms for EP (Seeger, Nickish)
 
 SDEs and SGMCMC (Sebastian)
 * Emily Fox Family of SDEs paper
