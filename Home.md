@@ -13,6 +13,7 @@ Date| Topic|Presenters
 ## Upcoming Topics:
 Variational inference and expectation propagation (Yee Whye)
 * Wainwright & Jordan
+* Leave Pima Indians Alone (Ridgeway & Chopin)
 * EP for approximate inference (Heskes & Zoeter)
 * BB-alpha
 * Convergent EP (Lobato), 
