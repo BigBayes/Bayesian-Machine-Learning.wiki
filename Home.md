@@ -9,6 +9,9 @@ Date| Topic|Presenters
 2 February 2016 | [W&J](https://www.eecs.berkeley.edu/~wainwrig/Papers/WaiJor08_FTML.pdf) chap 3 - 4.1 | Leonard Hasenclever + Stefan Webb
 9 February 2016 | [W&J](https://www.eecs.berkeley.edu/~wainwrig/Papers/WaiJor08_FTML.pdf) rest of chap 4, (chap 5) | Thibaut Lienart, Xiaoyu Lu
 16 February 2016 | Leave Pima Indians Alone | Marco, Valerio
+23 February 2016 | Convergent EP for Dynamic Bayes Nets (Heskes & Zoeter), extended version |
+1 March 2016 | Stochastic EP, BB-alpha | 
+8 March 2016 | 
 
 ## Upcoming Topics:
 Variational inference and expectation propagation (Yee Whye)
