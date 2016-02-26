@@ -22,6 +22,7 @@ Variational inference and expectation propagation (Yee Whye)
 * Convergent EP (Lobato), 
 * Fast convergent algorithms for EP (Seeger, Nickish)
 * EP for GP (which paper?)
+* [Variational inference for Monte Carlo objectives](http://arxiv.org/abs/1602.06725)
 
 SDEs and SGMCMC (Sebastian)
 * Emily Fox Family of SDEs paper
