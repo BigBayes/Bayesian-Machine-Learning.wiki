@@ -14,12 +14,16 @@ Date| Topic|Presenters
 8 March 2016 | Stochastic EP, BB-alpha
 
 ## SDEs and Stochastic Gradient Sampling
+
+References to Literature  [[SDE-SGMCMC-Literature|SDE-SGMCMC-Literature]]> 
+
 Date| Topic|Presenters
 ----|----|----
-19 April | SDEs | Tigran Nagapetyan **Recommended Reading**: Chapter 3 of  [Omiros notes]  (http://www.econ.upf.edu/~omiros/course_notes.pdf)  **Further Reading** Duncan, Computational Stochastic Processes, see repository
+19 April | SDEs | Tigran Nagapetyan  Chapter 3 of  [Omiros notes]  (http://www.econ.upf.edu/~omiros/course_notes.pdf) (please read before Tuesday), **Recommended Reading**:  Duncan, [Computational Stochastic Processes](https://github.com/BigBayes/Bayesian-Machine-Learning/blob/master/duncan-sdes.pdf) Computational Stochastic 
 26 April | SDEs and their discretisations | Tigran Nagapetyan and Sebastian Vollmer
 03 May | Ergodicity of SDEs and their discretisation |Sebastian Vollmer
 
+Possible Papers to discuss:
 
 ## Upcoming Topics:
 Variational inference and expectation propagation (Yee Whye)
