@@ -16,7 +16,7 @@ Date| Topic|Presenters
 ## SDEs and Stochastic Gradient Sampling
 Date| Topic|Presenters
 ----|----|----
-19 April | SDEs | Tigran Nagapetyan **Recommended Reading: Chapter 3 of ** [Omiros notes]  (http://www.econ.upf.edu/~omiros/course_notes.pdf)  **Further Reading** 
+19 April | SDEs | Tigran Nagapetyan **Recommended Reading**: Chapter 3 of  [Omiros notes]  (http://www.econ.upf.edu/~omiros/course_notes.pdf)  **Further Reading** Duncan, Computational Stochastic Processes, see repository
 26 April | SDEs and their discretisations | Tigran Nagapetyan and Sebastian Vollmer
 03 May | Ergodicity of SDEs and their discretisation |Sebastian Vollmer
 
