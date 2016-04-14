@@ -23,4 +23,4 @@ Ben Leimkuhler, Matthews, Charles [Molecular Dynamics, With Deterministic and St
 Andreas Eberle, [Markov Processes](https://wt.iam.uni-bonn.de/fileadmin/WT/Inhalt/people/Andreas_Eberle/MarkovProcesses/MPSkript1415.pdf)
 
 
-## SGCMCMC literature
+# SGCMCMC literature
