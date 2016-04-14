@@ -19,7 +19,7 @@ References to Literature  [[SDE-SGMCMC-Literature|SDE-SGMCMC-Literature]]>
 
 Date| Topic|Presenters
 ----|----|----
-19 April | SDEs | Tigran Nagapetyan  Duncan, [Computational Stochastic Processes] p.59-61 and sections 4.5-4.8 without 4.7.1 (https://github.com/BigBayes/Bayesian-Machine-Learning/blob/master/duncan-sdes.pdf) Computational Stochastic (please read before Tuesday). Also consider chapter 3 of  [Omiros notes]  (http://www.econ.upf.edu/~omiros/course_notes.pdf) for very gentle introduction , **Recommended Reading**:  
+19 April | SDEs | Tigran Nagapetyan  Duncan, [Computational Stochastic Processes](https://github.com/BigBayes/Bayesian-Machine-Learning/blob/master/duncan-sdes.pdf)  p.59-61 and sections 4.5-4.8 without 4.7.1 (please read before Tuesday). Also consider chapter 3 of  [Omiros notes]  (http://www.econ.upf.edu/~omiros/course_notes.pdf) for very gentle introduction , **Recommended Reading**:  
 26 April | SDEs and their discretisations | Tigran Nagapetyan and Sebastian Vollmer
 03 May | Ergodicity of SDEs and their discretisation |Sebastian Vollmer
 
