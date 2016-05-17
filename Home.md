@@ -1,6 +1,10 @@
+# Bayesian-Machine-Learning
+Weekly Reading Group on Bayesian Machine Learning
 
 * **When?** Every Tuesday at **2:30pm** 
 * **Where?** LG.04, Department of Statistics, 24-29 St Giles'
+* **Administrators:** palla@stats.ox.ac.uk or flaxman@stats.ox.ac.uk 
+
 
 ## Upcoming
 Date| Topic|Presenters
