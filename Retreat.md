@@ -1,3 +1,6 @@
+# What to bring
+* Towels ???
+
 
 # Work
 1pm-4pm
